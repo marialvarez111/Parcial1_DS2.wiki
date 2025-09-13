@@ -1,0 +1,7 @@
+|ID ASR | Requisito | Prioridad | Justificación|
+|-|-|-|-|
+|ASR-1 | El sistema debe responder en ≤ 2 segundos en el 95% de las consultas realizadas por los ciudadanos. | Alta | El rendimiento es crítico durante picos de uso (ej. pagos de impuestos). Impacta directamente la satisfacción ciudadana y la adopción de la plataforma.|
+|ASR-2 | La plataforma debe garantizar una disponibilidad del 99.9% mensual. | Alta | Si el sistema no está disponible, los ciudadanos no pueden realizar trámites y se pierde la confianza en el servicio digital.|
+|ASR-3 | Toda la información debe transmitirse cifrada (TLS 1.2+), almacenarse con AES-256 y aplicar control de roles. | Alta | La protección de datos personales es obligatoria por normativas legales y de privacidad, además de evitar riesgos de seguridad.|
+|ASR-4 | El sistema debe escalar hasta 10 veces la carga promedio de usuarios en días de alta demanda. | Media | Permite soportar los días de mayor tráfico sin degradación del servicio, evitando interrupciones en trámites clave.|
+|ASR-5 | La plataforma debe integrarse con los sistemas existentes de la administración pública mediante APIs REST. | Media | La interoperabilidad garantiza que la plataforma no quede aislada y pueda conectarse con servicios futuros (pagos, identificación digital, etc.)|
